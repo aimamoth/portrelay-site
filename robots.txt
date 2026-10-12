@@ -44,4 +44,4 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://aimamoth.github.io/portrelay-site/sitemap.xml
+Sitemap: https://yachtrelayai.com/sitemap.xml
