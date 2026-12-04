@@ -8,7 +8,7 @@ async function futureSlugs(env, url) {
     const r = await env.ASSETS.fetch(new Request(new URL("/blog/schedule.json", url).toString()));
     if (!r.ok) return [];
     const sched = await r.json();
-    const today = new Date().toISOString().slice(0, 10);
+    const today = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10); // publish dates are India time (UTC+5:30)
     return Object.keys(sched).filter((k) => sched[k] > today);
   } catch (e) { return []; }
 }
