@@ -1,0 +1,20 @@
+# YachtRelay AI
+
+> YachtRelay AI builds AI sales and charter desks for yacht charter operators, brokerages and management houses, and runs YachtRelay Market, a commission-free yacht charter marketplace (market.yachtrelayai.com). Founder: Sovon Shaik. Offices in Canada, Switzerland and India.
+
+## Products
+- [Charter Booking Concierge](https://yachtrelayai.com/charter-booking): AI concierge that answers charter enquiries in minutes across phone, WhatsApp, web chat and email, qualifies them and follows up.
+- [YachtRelay Market](https://market.yachtrelayai.com/): commission-free charter marketplace; operators list after a written yes, 14-day trial then $99 a month, enquiries go straight to the operator.
+- [AI Visibility Test](https://market.yachtrelayai.com/ai-visibility): free check of what AI assistants say about a charter company.
+- [Readiness Check](https://yachtrelayai.com/readiness-check): self-assessment for charter and brokerage AI readiness.
+
+## Guides
+- [How Charter Guests Use AI to Choose an Operator, and the 6 Things It Checks on Your Website](https://yachtrelayai.com/blog/how-charter-guests-use-ai-to-choose-an-operator): how guests use AI assistants to shortlist yacht charter operators: Global Rescue 2025 (22% used genAI to plan a trip; 79% uncomfortable letting AI book), 12 bookings from ChatGPT at one operator, 3 rules for being shortlisted, 6 website checks (structured data, FAQ, plain-text prices, reviews, robots.txt, llms.txt), and 6 first-timer questions.
+- [How to Win the Charter Enquiry: Reply Speed, Languages and Honest Listings](https://yachtrelayai.com/blog/how-to-win-the-charter-enquiry): winning yacht charter enquiries: guests write to three operators; first useful reply wins (HBR 2011: responding within an hour, 7x more likely to qualify a lead); weekend enquiries wait up to 62 hours; three-part first reply; five common replies in three languages; ghost listings; five listing honesty fixes.
+- [Building a Commission-Free Charter Marketplace: 8 Trust Lessons From Our First Operators](https://yachtrelayai.com/blog/commission-free-charter-marketplace-trust-lessons): trust lessons from building YachtRelay Market: the questions operators ask before listing, written permission before publishing, a Verified badge that means a dated human check, no phone numbers on public listings, an AI listing assistant that never invents specs, search that respects budgets, a worked commission example, and sorting replies into not interested, not now, not me.
+- [Voice AI for Yacht Charter Companies: What Shipped in Late 2026 and When Not to Use It](https://yachtrelayai.com/blog/voice-ai-for-yacht-charter-companies-2026): voice AI for yacht charter companies, Nov to Dec 2026: 13 releases in one week (Voice AI Space), Amazon Transcribe Turbo preview (615 ms turn-taking, hints 87% to 97%, vendor figures), speech-to-speech previews (Microsoft MAI Realtime 1, Alibaba Qwen Audio 3.1 Live), multilingual models hosted in phone platforms; when to use 3-step vs 1-step; calls never to give a voice agent; start with evenings and weekends.
+- [Blog index](https://yachtrelayai.com/blog/): all guides.
+
+## Contact
+- sovon@aimamoth.com
+- Book a call: https://aimamoth-zohomail.zohobookings.in/#/meetSovon

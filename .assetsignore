@@ -1,0 +1,9 @@
+.env
+.env.*
+.git
+.gitignore
+.assetsignore
+.wrangler
+wrangler.jsonc
+worker.js
+node_modules

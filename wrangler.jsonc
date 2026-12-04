@@ -1,0 +1,13 @@
+{
+  // Deploy: npx wrangler deploy (from this folder). .assetsignore keeps .env, .git and these files off the site.
+  "name": "portrelay-site",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-06",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/blog/*", "/blog", "/sitemap.xml", "/llms.txt"]
+  },
+  "routes": [{ "pattern": "yachtrelayai.com", "custom_domain": true }],
+  "workers_dev": true
+}
