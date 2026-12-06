@@ -375,8 +375,13 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);
 /* ---------- phones ---------- */
 .burger{display:none}
 .mnav{display:none}
+@keyframes inup{from{opacity:0;transform:translateY(36px) scale(.96)}to{opacity:1;transform:none}}
 @media (max-width:900px){
   html{scroll-snap-type:none}
+  /* cards slide up, not in from the right, so the page never gets wider than the phone */
+  .s2{overflow-x:clip}
+  .inr,.inr2{animation-name:inup}
+  .no-sda .inr,.no-sda .inr2{transform:translateY(36px) scale(.96)}
   .burger{display:grid;place-items:center;width:44px;height:44px;margin-left:8px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:inherit;cursor:pointer;flex-shrink:0}
   .burger svg{width:22px;height:22px}
   header{gap:0}.mark{margin-right:auto}
